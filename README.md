@@ -18,8 +18,6 @@ Eu sou o Kauã Kavin, Atualmente cursando para me tornar um Desenvolvedor Front 
 
 <br> 
 
-<a href="www.linkedin.com/in/kaua-kavin"> <img width="40" alt="icons8-linkedin-48" src="https://github.com/user-attachments/assets/9703c0ea-d5fd-4701-86ed-2cce17482d81" /> <a/>
-<a href="kavinkaua7@gmail.com"> <img width="38" alt="icons8-nova-mensagem-50" src="https://github.com/user-attachments/assets/5356e408-e248-4a9a-8df1-7d1820dfd116" /> <a/>
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/kaua-kavin)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kavinkaua7@gmail.com)
 
